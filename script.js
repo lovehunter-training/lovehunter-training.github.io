@@ -15,9 +15,9 @@
   var MENU = {
     title: { ru: 'Обучение · 2026', uk: 'Навчання · 2026', en: 'Training · 2026' },
     items: [
-      { href: 'index.html', ru: 'День 1 — Основы и рассылки', uk: 'День 1 — Основи та розсилки', en: 'Day 1 — Basics & Mailings' },
-      { href: 'chapter2.html', ru: 'День 2 — Сайт, письма и ИИ', uk: 'День 2 — Сайт, листи та ШІ', en: 'Day 2 — Site, Letters & AI' },
-      { href: 'chapter3.html', ru: 'День 3 — Правила и итог', uk: 'День 3 — Правила та підсумок', en: 'Day 3 — Rules & Final Check' },
+      { href: 'day1.html', ru: 'День 1 — Основы и рассылки', uk: 'День 1 — Основи та розсилки', en: 'Day 1 — Basics & Mailings' },
+      { href: 'day2.html', ru: 'День 2 — Сайт, письма и ИИ', uk: 'День 2 — Сайт, листи та ШІ', en: 'Day 2 — Site, Letters & AI' },
+      { href: 'day3.html', ru: 'День 3 — Правила и итог', uk: 'День 3 — Правила та підсумок', en: 'Day 3 — Rules & Final Check' },
       { href: 'wallet/index.html', ru: '💰 Криптокошелёк', uk: '💰 Криптогаманець', en: '💰 Crypto wallet' }
     ],
     forbidden: { href: 'forbidden.html', ru: '⛔ Что запрещено', uk: '⛔ Що заборонено', en: '⛔ What Is Forbidden' }
@@ -29,7 +29,7 @@
     { code: 'en', flag: '🇬🇧', label: 'EN', title: 'English' }
   ];
 
-  var current = location.pathname.split('/').pop() || 'index.html';
+  var current = location.pathname.split('/').pop() || 'day1.html';
 
   function el(tag, attrs, children) {
     var n = document.createElement(tag);
@@ -46,7 +46,7 @@
     var side = document.getElementById('sidebar');
     if (!side) return;
     side.innerHTML = '';
-    var logo = el('a', { href: 'index.html', 'class': 'logo' });
+    var logo = el('a', { href: 'day1.html', 'class': 'logo' });
     var word = el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['LOVE']), el('span', { 'class': 'rest' }, ['HUNTER'])]);
     var sub = el('span', { 'class': 'logo-sub' }, multi(MENU.title));
     logo.appendChild(word); logo.appendChild(sub);
