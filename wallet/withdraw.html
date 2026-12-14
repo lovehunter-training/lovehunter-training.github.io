@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Криптокошелёк — 4. Вывод на карту</title>
+    <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='uk')l='ru';if(['ru','en'].indexOf(l)>-1)document.documentElement.lang=l}catch(e){}try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+    <link rel="stylesheet" href="../style.css?v=4">
+</head>
+<body class="wallet" data-title-ru="Криптокошелёк — 4. Вывод на карту" data-title-en="Crypto wallet — 4. Withdrawing to a card">
+
+<nav class="sidebar" id="sidebar"></nav>
+
+<div class="main-content">
+
+<!-- ===================== RU ===================== -->
+<div data-lang="ru">
+<h1>Глава 4. Вывод денег на карту через P2P</h1>
+<div class="card">
+<h2>Что такое P2P-ордер</h2>
+<p>Это прямая сделка между двумя людьми, а биржа выступает гарантом. Когда вы продаёте, например, 100 USDT, они блокируются на счёте биржи. Покупатель переводит вам деньги на карту, и только после вашего подтверждения биржа отдаёт ему криптовалюту.</p>
+</div>
+<div class="card">
+<h2>Шаг 1. Привяжите банковскую карту</h2>
+<p>Сначала добавьте реквизиты, на которые придут деньги. Откройте <b>P2P → Способы оплаты</b>, нажмите «Добавить новый метод» и введите данные карты (номер карты и название банка).</p>
+<img src="img/p2p_main.png" alt="Привязка карты" class="screenshot narrow" loading="lazy">
+<div class="important-note"><b>Важно:</b> привязывайте только карту, оформленную на ваше имя. Имя в банке должно полностью совпадать с именем, которое вы указали при верификации на Binance. Если данные разные, покупатель может отменить сделку.</div>
+</div>
+<div class="card">
+<h2>Шаг 2. Создайте ордер на продажу</h2>
+<p>Введите сумму для продажи (например, 100 $). Биржа сразу покажет, сколько денег вы получите по текущему курсу.</p>
+<img src="img/p2p_card.png" alt="Создание ордера" class="screenshot narrow" loading="lazy">
+</div>
+<div class="card">
+<h2>Шаг 3. Выберите способ оплаты</h2>
+<p>Выберите карту, которую привязали ранее (например, Монобанк или ПриватБанк). Именно на неё покупатель обязан перевести вам деньги.</p>
+<img src="img/p2p_sell.png" alt="Выбор банка" class="screenshot narrow" loading="lazy">
+</div>
+<div class="card">
+<h2>Шаг 4. Проверьте и опубликуйте</h2>
+<p>Это последний экран перед тем, как сделка станет активной. Ещё раз проверьте сумму и способ оплаты.</p>
+<img src="img/p2p_confirm.png" alt="Финальный ордер" class="screenshot narrow" loading="lazy">
+</div>
+<div class="premium-danger">
+<span class="danger-text">Золотое правило</span>
+<h3>Никогда не нажимайте «Платёж получен», пока не увидите деньги в приложении своего банка</h3>
+<ol class="steps-inline" style="max-width:520px;margin:12px auto 0;">
+<li>Дождитесь уведомления от банковского приложения.</li>
+<li>Проверьте баланс карты сами.</li>
+<li>Только после этого нажмите «Подтвердить» на Binance.</li>
+</ol>
+</div>
+<div style="text-align:center;"><a class="video-btn" href="../chapter2.html">← НАЗАД К ОБУЧЕНИЮ</a></div>
+</div>
+
+<!-- ===================== EN ===================== -->
+<div data-lang="en">
+<h1>Chapter 4. Withdrawing to your card via P2P</h1>
+<div class="card">
+<h2>What is a P2P order</h2>
+<p>It's a direct deal between two people, with the exchange acting as a guarantor. When you sell, for example, 100 USDT, it's locked in the exchange's escrow. The buyer sends money to your card, and only after you confirm does the exchange release the crypto to them.</p>
+</div>
+<div class="card">
+<h2>Step 1. Link your bank card</h2>
+<p>First, add the details where the money will arrive. Open <b>P2P → Payment methods</b>, tap "Add a new method" and enter your card details (card number and bank name).</p>
+<img src="img/p2p_main.png" alt="Linking a card" class="screenshot narrow" loading="lazy">
+<div class="important-note"><b>Important:</b> only link a card in your own name. The name at your bank must exactly match the name you used for Binance verification. If they differ, the buyer may cancel the deal.</div>
+</div>
+<div class="card">
+<h2>Step 2. Create a sell order</h2>
+<p>Enter the amount to sell (for example, $100). The exchange will instantly show how much money you'll receive at the current rate.</p>
+<img src="img/p2p_card.png" alt="Creating an order" class="screenshot narrow" loading="lazy">
+</div>
+<div class="card">
+<h2>Step 3. Choose the payment method</h2>
+<p>Choose the card you linked earlier (for example, Monobank or PrivatBank). The buyer must send the money to exactly this card.</p>
+<img src="img/p2p_sell.png" alt="Choosing a bank" class="screenshot narrow" loading="lazy">
+</div>
+<div class="card">
+<h2>Step 4. Review and publish</h2>
+<p>This is the last screen before the deal goes live. Double-check the amount and payment method.</p>
+<img src="img/p2p_confirm.png" alt="Final order" class="screenshot narrow" loading="lazy">
+</div>
+<div class="premium-danger">
+<span class="danger-text">The golden rule</span>
+<h3>Never tap "Payment received" until you see the money in your banking app</h3>
+<ol class="steps-inline" style="max-width:520px;margin:12px auto 0;">
+<li>Wait for the notification from your banking app.</li>
+<li>Check your card balance yourself.</li>
+<li>Only then tap "Confirm" on Binance.</li>
+</ol>
+</div>
+<div style="text-align:center;"><a class="video-btn" href="../chapter2.html">← BACK TO TRAINING</a></div>
+</div>
+
+</div>
+
+<script src="wallet.js?v=4"></script>
+</body>
+</html>

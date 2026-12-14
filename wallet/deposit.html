@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Криптокошелёк — 3. Получение оплаты</title>
+    <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(l==='uk')l='ru';if(['ru','en'].indexOf(l)>-1)document.documentElement.lang=l}catch(e){}try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+    <link rel="stylesheet" href="../style.css?v=4">
+</head>
+<body class="wallet" data-title-ru="Криптокошелёк — 3. Получение оплаты" data-title-en="Crypto wallet — 3. Getting paid">
+
+<nav class="sidebar" id="sidebar"></nav>
+
+<div class="main-content">
+
+<!-- ===================== RU ===================== -->
+<div data-lang="ru">
+<h1>Глава 3. Как получить адрес для выплаты</h1>
+<div class="card">
+<h2>Получение зарплаты — сеть TRC-20</h2>
+<p>Чтобы вам прислали деньги, нужно отправить администратору адрес вашего кошелька. В приложении Binance откройте <b>Кошелёк → Ввод (Deposit)</b>, выберите монету <b>USDT</b> и — самое важное — сеть <b>Tron (TRC20)</b>.</p>
+<img src="img/trc20.png" alt="Выбор сети TRC20" class="screenshot" loading="lazy">
+<p class="caption">Нажмите на скрин, чтобы увеличить</p>
+<p>Скопируйте адрес, который покажет Binance, и отправьте его администратору. Адрес в сети TRC-20 всегда начинается с буквы <b>T</b> и выглядит примерно так:</p>
+<span class="wallet-address">TXYZ1234567890abcdefghijklmnopqrstuvwx</span>
+<p style="margin-top:10px;">Это как реквизиты вашей банковской карты, только для криптовалюты.</p>
+</div>
+<div class="premium-danger">
+<span class="danger-text">Внимание: строго выбирайте сеть TRC-20!</span>
+<p style="text-align:center;">Это самая популярная сеть для выплат. Если вы отправите адрес в другой сети, <b>зарплата до вас не дойдёт</b>. Проверяйте название сети, прежде чем отправлять адрес.</p>
+</div>
+<div style="text-align:center;"><a class="video-btn" href="withdraw.html">ДАЛЕЕ: ВЫВОД НА КАРТУ →</a></div>
+</div>
+
+<!-- ===================== EN ===================== -->
+<div data-lang="en">
+<h1>Chapter 3. Getting your payout address</h1>
+<div class="card">
+<h2>Receiving your salary — TRC-20 network</h2>
+<p>To get paid, you need to send your wallet address to your administrator. In the Binance app open <b>Wallet → Deposit</b>, choose the <b>USDT</b> coin and — most importantly — the <b>Tron (TRC20)</b> network.</p>
+<img src="img/trc20.png" alt="Choosing the TRC20 network" class="screenshot" loading="lazy">
+<p class="caption">Click the screenshot to enlarge it</p>
+<p>Copy the address Binance shows you and send it to your administrator. A TRC-20 address always starts with the letter <b>T</b> and looks something like this:</p>
+<span class="wallet-address">TXYZ1234567890abcdefghijklmnopqrstuvwx</span>
+<p style="margin-top:10px;">Think of it as your bank card details, but for crypto.</p>
+</div>
+<div class="premium-danger">
+<span class="danger-text">Warning: always choose the TRC-20 network!</span>
+<p style="text-align:center;">It's the most common network for payouts. If you send an address on a different network, <b>your salary will not reach you</b>. Check the network name before you send your address.</p>
+</div>
+<div style="text-align:center;"><a class="video-btn" href="withdraw.html">NEXT: WITHDRAW TO CARD →</a></div>
+</div>
+
+</div>
+
+<script src="wallet.js?v=4"></script>
+</body>
+</html>
