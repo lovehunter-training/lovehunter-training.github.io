@@ -37,7 +37,7 @@
   function buildSidebar() {
     var side = document.getElementById('sidebar');
     var logo = el('a', { href: '../index.html', 'class': 'logo' });
-    logo.appendChild(el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['D']), el('span', { 'class': 'rest' }, ['TOOLS'])]));
+    logo.appendChild(el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['LOVE']), el('span', { 'class': 'rest' }, ['HUNTER'])]));
     logo.appendChild(el('span', { 'class': 'logo-sub' }, multi(MENU.title)));
     side.appendChild(logo);
     var ul = el('ul');
