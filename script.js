@@ -50,7 +50,7 @@
     if (!side) return;
     side.innerHTML = '';
     var logo = el('a', { href: 'index.html', 'class': 'logo' });
-    var word = el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['D']), el('span', { 'class': 'rest' }, ['TOOLS'])]);
+    var word = el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['LOVE']), el('span', { 'class': 'rest' }, ['HUNTER'])]);
     var sub = el('span', { 'class': 'logo-sub' }, multi(MENU.title));
     logo.appendChild(word); logo.appendChild(sub);
     side.appendChild(logo);

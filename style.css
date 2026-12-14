@@ -74,7 +74,7 @@ b, strong { font-weight: 600; }
   background: var(--sidebar); border-right: 1px solid var(--border); padding: 22px 14px;
 }
 .logo { display: block; text-decoration: none; padding: 4px 8px 18px; border-bottom: 1px solid var(--border); margin-bottom: 14px; }
-.logo-word { font-family: var(--sans); font-weight: 800; font-size: 1.9rem; letter-spacing: 0.08em; line-height: 1; }
+.logo-word { font-family: var(--sans); font-weight: 800; font-size: 1.6rem; letter-spacing: 0.06em; line-height: 1; white-space: nowrap; }
 .logo-word .d { color: var(--logo-d); }
 .logo-word .rest { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .logo-sub { display: block; margin-top: 8px; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
