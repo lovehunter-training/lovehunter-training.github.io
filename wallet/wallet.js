@@ -13,18 +13,18 @@
   var MENU = {
     title: { ru: 'Криптокошелёк', en: 'Crypto wallet' },
     items: [
-      { href: 'index.html', ru: '1. Регистрация', en: '1. Sign-up' },
+      { href: 'day1.html', ru: '1. Регистрация', en: '1. Sign-up' },
       { href: 'security.html', ru: '2. Верификация', en: '2. Verification' },
       { href: 'deposit.html', ru: '3. Получение оплаты', en: '3. Getting paid' },
       { href: 'withdraw.html', ru: '4. Вывод на карту', en: '4. Withdraw to card' }
     ],
-    back: { href: '../chapter2.html#money', ru: '← Назад к обучению', en: '← Back to training' }
+    back: { href: '../day2.html#money', ru: '← Назад к обучению', en: '← Back to training' }
   };
   var FLAGS = [
     { code: 'ru', flag: '🇷🇺', label: 'RU', title: 'Русский' },
     { code: 'en', flag: '🇬🇧', label: 'EN', title: 'English' }
   ];
-  var current = location.pathname.split('/').pop() || 'index.html';
+  var current = location.pathname.split('/').pop() || 'day1.html';
 
   function el(tag, attrs, children) {
     var n = document.createElement(tag);
@@ -36,7 +36,7 @@
 
   function buildSidebar() {
     var side = document.getElementById('sidebar');
-    var logo = el('a', { href: '../index.html', 'class': 'logo' });
+    var logo = el('a', { href: '../day1.html', 'class': 'logo' });
     logo.appendChild(el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['LOVE']), el('span', { 'class': 'rest' }, ['HUNTER'])]));
     logo.appendChild(el('span', { 'class': 'logo-sub' }, multi(MENU.title)));
     side.appendChild(logo);
