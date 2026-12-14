@@ -13,7 +13,7 @@
   var MENU = {
     title: { ru: 'Криптокошелёк', en: 'Crypto wallet' },
     items: [
-      { href: 'day1.html', ru: '1. Регистрация', en: '1. Sign-up' },
+      { href: 'index.html', ru: '1. Регистрация', en: '1. Sign-up' },
       { href: 'security.html', ru: '2. Верификация', en: '2. Verification' },
       { href: 'deposit.html', ru: '3. Получение оплаты', en: '3. Getting paid' },
       { href: 'withdraw.html', ru: '4. Вывод на карту', en: '4. Withdraw to card' }
@@ -24,7 +24,7 @@
     { code: 'ru', flag: '🇷🇺', label: 'RU', title: 'Русский' },
     { code: 'en', flag: '🇬🇧', label: 'EN', title: 'English' }
   ];
-  var current = location.pathname.split('/').pop() || 'day1.html';
+  var current = location.pathname.split('/').pop() || 'index.html';
 
   function el(tag, attrs, children) {
     var n = document.createElement(tag);
