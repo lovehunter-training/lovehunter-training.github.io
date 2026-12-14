@@ -15,13 +15,10 @@
   var MENU = {
     title: { ru: 'Обучение · 2026', uk: 'Навчання · 2026', en: 'Training · 2026' },
     items: [
-      { href: 'index.html', ru: '1. Введение', uk: '1. Вступ', en: '1. Introduction' },
-      { href: 'chapter2.html', ru: '2. Услуги и расценки', uk: '2. Послуги та розцінки', en: '2. Services & Rates' },
-      { href: 'chapter3.html', ru: '3. Рассылки и аудитория', uk: '3. Розсилки та аудиторія', en: '3. Mailings & Audience' },
-      { href: 'chapter4.html', ru: '4. История на анкете', uk: '4. Історія на анкеті', en: '4. Profile Story' },
-      { href: 'chapter5.html', ru: '5. Работа с мужчинами', uk: '5. Робота з чоловіками', en: '5. Working with Men' },
-      { href: 'chapter6.html', ru: '6. Работа с ИИ', uk: '6. Робота з ШІ', en: '6. Working with AI' },
-      { href: 'chapter7.html', ru: '7. Задания', uk: '7. Завдання', en: '7. Assignments' }
+      { href: 'index.html', ru: 'День 1 — Основы и рассылки', uk: 'День 1 — Основи та розсилки', en: 'Day 1 — Basics & Mailings' },
+      { href: 'chapter2.html', ru: 'День 2 — Сайт, письма и ИИ', uk: 'День 2 — Сайт, листи та ШІ', en: 'Day 2 — Site, Letters & AI' },
+      { href: 'chapter3.html', ru: 'День 3 — Правила и итог', uk: 'День 3 — Правила та підсумок', en: 'Day 3 — Rules & Final Check' },
+      { href: 'wallet/index.html', ru: '💰 Криптокошелёк', uk: '💰 Криптогаманець', en: '💰 Crypto wallet' }
     ],
     forbidden: { href: 'forbidden.html', ru: '⛔ Что запрещено', uk: '⛔ Що заборонено', en: '⛔ What Is Forbidden' }
   };

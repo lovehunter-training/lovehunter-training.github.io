@@ -246,3 +246,7 @@ html[lang="ru"] .back-btn [data-lang="ru"], html[lang="en"] .back-btn [data-lang
 #zoom img { max-width: 95%; max-height: 92%; border-radius: 12px; border: 2px solid var(--accent); }
 .wallet-address { font-family: var(--mono); background: var(--panel-2); border: 1px dashed var(--border-strong); padding: 10px 14px; border-radius: 8px; display: inline-block; margin-top: 6px; word-break: break-all; }
 .steps-inline { margin: 10px 0 0 22px; line-height: 1.8; }
+
+/* Day pages: part titles */
+.part-title { font-family: var(--sans); font-size: 1.25rem; font-weight: 800; letter-spacing: 0; text-transform: none; color: var(--text); border-left: none; padding: 0; margin: 40px 0 16px; display: flex; align-items: center; gap: 12px; scroll-margin-top: 20px; }
+.part-title::after { content: ""; flex: 1; height: 1px; background: var(--border); }
