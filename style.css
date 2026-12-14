@@ -231,3 +231,18 @@ p + p { margin-top: 10px; }
   .rules-container { flex-direction: column; }
   h1 { font-size: 1.5rem; }
 }
+
+/* ---------- Wallet guide extras ---------- */
+.back-btn {
+  display: block; margin: 20px 0 6px; padding: 12px; border-radius: 10px; text-align: center; text-decoration: none;
+  font-family: var(--mono); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--accent-ink) !important; border: 1px solid var(--accent); background: var(--panel);
+}
+.back-btn:hover { background: var(--accent-soft); }
+html[lang="ru"] .back-btn [data-lang="ru"], html[lang="en"] .back-btn [data-lang="en"] { display: inline; }
+.screenshot.zoomable, .wallet .screenshot { cursor: zoom-in; }
+#zoom { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(15, 10, 8, 0.88); align-items: center; justify-content: center; cursor: zoom-out; padding: 20px; }
+#zoom.open { display: flex; }
+#zoom img { max-width: 95%; max-height: 92%; border-radius: 12px; border: 2px solid var(--accent); }
+.wallet-address { font-family: var(--mono); background: var(--panel-2); border: 1px dashed var(--border-strong); padding: 10px 14px; border-radius: 8px; display: inline-block; margin-top: 6px; word-break: break-all; }
+.steps-inline { margin: 10px 0 0 22px; line-height: 1.8; }
