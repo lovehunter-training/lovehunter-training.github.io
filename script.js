@@ -15,12 +15,13 @@
   var MENU = {
     title: { ru: 'ОБУЧЕНИЕ 2026', uk: 'НАВЧАННЯ 2026', en: 'TRAINING 2026' },
     items: [
-      { href: 'index.html', ru: '1. Виды рассылок', uk: '1. Види розсилок', en: '1. Types of Mailings' },
-      { href: 'chapter2.html', ru: '2. История на анкете', uk: '2. Історія на анкеті', en: '2. Profile Story' },
-      { href: 'chapter3.html', ru: '3. Услуги на сайте и расценки', uk: '3. Послуги на сайті та розцінки', en: '3. Site Services & Rates' },
-      { href: 'chapter4.html', ru: '4. Работа с мужчинами', uk: '4. Робота з чоловіками', en: '4. Working with Men' },
-      { href: 'chapter5.html', ru: '5. Ответы, рассылки и чаты', uk: '5. Відповіді, розсилки та чати', en: '5. Letters, Mailings & Chats' },
-      { href: 'chapter6.html', ru: '6. Работа с ИИ', uk: '6. Робота з ШІ', en: '6. Working with AI', isNew: true }
+      { href: 'index.html', ru: '1. Введение', uk: '1. Вступ', en: '1. Introduction' },
+      { href: 'chapter2.html', ru: '2. Услуги и расценки', uk: '2. Послуги та розцінки', en: '2. Services & Rates' },
+      { href: 'chapter3.html', ru: '3. Рассылки и аудитория', uk: '3. Розсилки та аудиторія', en: '3. Mailings & Audience' },
+      { href: 'chapter4.html', ru: '4. История на анкете', uk: '4. Історія на анкеті', en: '4. Profile Story' },
+      { href: 'chapter5.html', ru: '5. Работа с мужчинами', uk: '5. Робота з чоловіками', en: '5. Working with Men' },
+      { href: 'chapter6.html', ru: '6. Работа с ИИ', uk: '6. Робота з ШІ', en: '6. Working with AI' },
+      { href: 'chapter7.html', ru: '7. Задания', uk: '7. Завдання', en: '7. Assignments' }
     ],
     forbidden: { href: 'forbidden.html', ru: '⛔ Что запрещено', uk: '⛔ Що заборонено', en: '⛔ What Is Forbidden' }
   };
