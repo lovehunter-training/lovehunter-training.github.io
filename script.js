@@ -13,7 +13,7 @@
   }
 
   var MENU = {
-    title: { ru: 'ОБУЧЕНИЕ 2026', uk: 'НАВЧАННЯ 2026', en: 'TRAINING 2026' },
+    title: { ru: 'Обучение · 2026', uk: 'Навчання · 2026', en: 'Training · 2026' },
     items: [
       { href: 'index.html', ru: '1. Введение', uk: '1. Вступ', en: '1. Introduction' },
       { href: 'chapter2.html', ru: '2. Услуги и расценки', uk: '2. Послуги та розцінки', en: '2. Services & Rates' },
@@ -49,7 +49,11 @@
     var side = document.getElementById('sidebar');
     if (!side) return;
     side.innerHTML = '';
-    side.appendChild(el('h2', {}, multi(MENU.title)));
+    var logo = el('a', { href: 'index.html', 'class': 'logo' });
+    var word = el('div', { 'class': 'logo-word' }, [el('span', { 'class': 'd' }, ['D']), el('span', { 'class': 'rest' }, ['TOOLS'])]);
+    var sub = el('span', { 'class': 'logo-sub' }, multi(MENU.title));
+    logo.appendChild(word); logo.appendChild(sub);
+    side.appendChild(logo);
     var ul = el('ul');
     MENU.items.forEach(function (it) {
       var a = el('a', { href: it.href }, multi(it));
@@ -64,12 +68,29 @@
 
   function buildLangBar() {
     var bar = el('div', { 'class': 'lang-bar' });
+    var seg = el('div', { 'class': 'seg' });
     FLAGS.forEach(function (f) {
-      var b = el('button', { type: 'button', title: f.title, 'data-code': f.code }, [f.flag, el('span', {}, [f.label])]);
+      var b = el('button', { type: 'button', title: f.title, 'data-code': f.code }, [el('span', { 'class': 'flag' }, [f.flag]), f.label]);
       b.addEventListener('click', function () { setLang(f.code); });
-      bar.appendChild(b);
+      seg.appendChild(b);
     });
+    bar.appendChild(seg);
+    var tb = el('button', { type: 'button', 'class': 'theme-btn', id: 'theme-btn' });
+    tb.addEventListener('click', function () {
+      setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+    bar.appendChild(tb);
     document.body.insertBefore(bar, document.body.firstChild);
+  }
+
+  function setTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem('theme', t); } catch (e) {}
+    var tb = document.getElementById('theme-btn');
+    if (tb) {
+      tb.textContent = t === 'dark' ? '☀️' : '🌙';
+      tb.title = t === 'dark' ? 'Day mode' : 'Night mode';
+    }
   }
 
   function setLang(code) {
@@ -89,4 +110,5 @@
   buildSidebar();
   buildLangBar();
   setLang(savedLang());
+  setTheme(document.documentElement.getAttribute('data-theme') || 'light');
 })();
