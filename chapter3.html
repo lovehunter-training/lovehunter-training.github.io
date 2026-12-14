@@ -4,129 +4,125 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ОБУЧЕНИЕ 2026 - Глава 3: Услуги и Расценки</title>
+    <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang');if(['ru','uk','en'].indexOf(l)>-1)document.documentElement.lang=l}catch(e){}</script>
     <link rel="stylesheet" href="style.css">
-    <style>
-        /* Стили для ссылок в меню */
-        .sidebar ul li { padding: 0; }
-        .sidebar ul li a { display: block; padding: 15px 20px; color: #bdc3c7; text-decoration: none; width: 100%; }
-        .sidebar li.active a { color: white; }
-        
-        /* Стили для таблиц цен */
-        .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 20px 0; }
-        .price-item { background: #fff; border: 1px solid #e0e6ed; padding: 15px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.02); }
-        .price-tag { color: #27ae60; font-weight: bold; font-size: 1.1rem; }
-
-        .income-alert { background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%); color: white; padding: 20px; border-radius: 10px; text-align: center; margin: 25px 0; }
-        
-        .strategy-card { background: #fdfdfd; border-left: 5px solid #8e44ad; padding: 20px; margin: 20px 0; }
-        .phrase-list { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 15px; }
-        .phrase { background: #fff; border: 1px solid #eee; padding: 12px; border-radius: 5px; font-style: italic; color: #444; border-left: 3px solid #3498db; }
-
-        /* Блок Premium */
-        .premium-danger { background: #1a1a1a; color: #fff; padding: 30px; border-radius: 12px; border: 2px solid #e74c3c; margin-top: 40px; }
-        .danger-text { color: #e74c3c; font-weight: bold; text-transform: uppercase; font-size: 1.2rem; display: block; margin-bottom: 15px; text-align: center; }
-    </style>
 </head>
-<body>
+<body data-title-ru="ОБУЧЕНИЕ 2026 - Глава 3: Услуги и Расценки" data-title-uk="НАВЧАННЯ 2026 - Розділ 3: Послуги та розцінки" data-title-en="TRAINING 2026 - Chapter 3: Site Services & Rates">
 
-    <div class="sidebar">
-    <h2>ОБУЧЕНИЕ 2026</h2>
-    <ul>
-        <li><a href="index.html">1. Виды рассылок</a></li>
-        <li><a href="chapter2.html">2. История на анкете</a></li>
-        <li><a href="chapter3.html">3. Услуги на сайте и расценки</a></li>
-        <li><a href="chapter4.html">4. Работа с мужчинами</a></li>
-        <li><a href="chapter5.html">5. Схема работы</a></li>
-    </ul>
-</div>
+<nav class="sidebar" id="sidebar"></nav>
 
-    <div class="main-content">
-        <h1>Глава 3: Услуги на сайте и расценки</h1>
+<div class="main-content">
 
-        <div class="card">
-            <h2>За что мы получаем деньги?</h2>
-            <p>На сайте есть два стиля работы. Кто-то любит вести много чатов одновременно, «продавая» фото, а кто-то делает упор на письма. Я советую совмещать оба стиля для максимального баланса.</p>
-            
-            <div class="price-grid">
-                <div class="price-item"><span>Минута чата</span><span class="price-tag">0,14 $</span></div>
-                <div class="price-item"><span>Фото в чате (просмотр)</span><span class="price-tag">1,5 $</span></div>
-                <div class="price-item"><span>Ответ на письмо (Inbox)</span><span class="price-tag">1,5 $</span></div>
-                <div class="price-item"><span>Видео в письме (просмотр)</span><span class="price-tag">1,0 $</span></div>
-            </div>
-            
-            <p><b>Важно:</b> За входящее письмо деньги не начисляются. Вам нужно именно <b>ответить</b> на него, чтобы баланс засчитался. Фото в письмах бесплатные, поэтому акцент делаем на платные видео.</p>
+<!-- ===================== RU ===================== -->
+<div data-lang="ru">
+    <h1>Глава 3: Услуги на сайте и расценки</h1>
 
-            <div class="income-alert">
-                <h3>ТВОЙ ДОХОД: 40% от общего баланса анкеты в конце месяца</h3>
-            </div>
+    <div class="card">
+        <h2>За что мы получаем деньги?</h2>
+        <p>На сайте есть два стиля работы: кто-то любит вести много чатов одновременно, а кто-то делает упор на письма. Советую совмещать оба стиля для максимального баланса.</p>
+        <div class="price-grid">
+            <div class="price-item"><span>Минута чата</span><span class="price-tag">0,14 $</span></div>
+            <div class="price-item"><span>Фото в чате (отправленное или полученное)</span><span class="price-tag">1,5 $</span></div>
+            <div class="price-item"><span>Ответ на письмо</span><span class="price-tag">1,5 $</span></div>
+            <div class="price-item"><span>Просмотр видео в письме</span><span class="price-tag">1,0 $</span></div>
         </div>
-
-        <div class="card">
-            <h2>Функционал подарков</h2>
-            <p>Мужчина может отправить физический подарок (цветы, колье, iPhone, ноутбук). Но мы нацелены на <b>денежные подарки</b> — процент с них значительно выше.</p>
-            
-            <div class="strategy-card">
-                <h3>Хитрости и секреты выбивания подарков</h3>
-                <p>Главное — привязать мужчину эмоционально. Если он чувствует вас частью своей жизни, он сделает всё, чтобы вам угодить, даже если у него мало денег.</p>
-                <ul style="margin-left: 20px; margin-top: 15px; line-height: 1.8;">
-                    <li><b>Разведка:</b> Узнайте его финансовое положение, расходы и сбережения.</li>
-                    <li><b>Ваш статус:</b> Создайте историю о больших расходах и потерях в прошлом. Вы — человек достатка, который временно в трудной ситуации.</li>
-                    <li><b>Срочность:</b> Используйте проблемы со здоровьем, родственниками или долгами, чтобы создать чувство необходимости помощи прямо сейчас.</li>
-                    <li><b>Экономическая разница:</b> Покажите, что 200$ для него — мелочь, а для вас — спасение и огромная сумма.</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="card">
-            <h2>Как выбивать подарок? (Пошагово)</h2>
-            <p><b>1. Сбор информации:</b> Как живет мужчина? Сколько тратит в месяц? Есть ли сбережения?</p>
-            <p><b>2. Расположение:</b> Расскажите, что у вас когда-то были сотни тысяч долларов сбережений, но "что-то случилось". Это сближает на социальном уровне.</p>
-            <p><b>3. Привязка:</b> Влюбить мужчину можно за 1 неделю. Если он финансово и эмоционально привязан, ему сложно отказать в помощи.</p>
-            
-            <h3 style="margin-top:20px;">Рабочие ситуации (Темы):</h3>
-            <ul style="margin-left: 20px; color: #c0392b; line-height: 1.8;">
-                <li>Здоровье женщины (используйте аккуратно).</li>
-                <li>Ситуации с родителями/родственниками.</li>
-                <li>Проблемы с деньгами для поездки (но не просите на билет!). Например: задолженность по квартире, коммуналка (не выпустят из страны), оплата отеля.</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h2>Особенности, секреты и фразы</h2>
-            <p>Используйте эти фразы как рычаги давления. Нужно давить на жалость и на его мужскую обязанность помочь женщине.</p>
-            
-            <div class="phrase-list">
-                <div class="phrase">"Как я могу платить за все сама и со всем справляться? Я так устала..."</div>
-                <div class="phrase">"Дорогой, ты привык помогать женщине в отношениях или каждый решает свои проблемы отдельно?"</div>
-                <div class="phrase">"Мне неловко просить тебя о помощи, я никогда не сижу на шее у мужчины, но твоя забота делает меня сильнее."</div>
-                <div class="phrase">"Я думаю, мне нужно начать продавать свои украшения и вещи, чтобы справиться с этим..."</div>
-                <div class="phrase">"Милый, ты правда готов помочь? Я так благодарна... мне стыдно, что я становлюсь твоей финансовой проблемой."</div>
-            </div>
-
-            <div class="important-note" style="margin-top: 20px; border-left: 5px solid #e67e22; background: #fff5eb; padding: 15px;">
-                <b>Секретный прием:</b> Когда мужчина говорит, что хотел бы помочь, но еще не прислал денег — поставьте его перед фактом, что он <b>уже</b> согласился. <br>
-                <i>"Оо, спасибо, что ты согласился, милый! Я так благодарна. Ты думаешь, когда сможешь прислать деньги?"</i>. <br>
-                Ему будет неловко позориться и он будет обязан выполнить "обещание".
-            </div>
-        </div>
-
-        <div class="premium-danger">
-            <span class="danger-text">Premium Communication — ВАЖНО</span>
-            <p>Эта функция позволяет мужчине выкупить твои данные (телефон, почту), если он писал тебе месяц и потратил 2000 кредитов.</p>
-            
-            <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 8px; margin: 20px 0;">
-                <p><b>Твоя тактика:</b> В начале говори: <i>"Я понятия не имею, что это за функция, а вдруг это небезопасно? Дай мне почитать об этом"</i>. Увиливай до последнего.</p>
-                <p style="margin-top: 15px;">Это отличный рычаг: пока он ждет обмена, он продолжает тратить деньги.</p>
-            </div>
-
-            <h3 style="color: #e74c3c; text-align: center; border: none;">НИКОГДА НЕ СОГЛАШАЙСЯ НА ОБМЕН ДАННЫМИ</h3>
-            <p style="text-align: center; margin-top: 10px; font-weight: bold;">Даже если он выполнил условия — ты не должна говорить «ДА». Если ситуация дошла до предела — пиши админу, будем решать вместе.</p>
-        </div>
-
-        <div class="important-note" style="margin-top: 30px;">
-            <b>Напоминание:</b> Все слова подкрепляйте фотографиями из галереи или из интернета. Если говорите о проблемах — покажите их (чеки, пустой холодильник, грустное селфи). Визуальный ряд работает безотказно.
-        </div>
+        <p><b>Важно:</b> за входящее письмо деньги не начисляются — нужно именно <b>ответить</b> на него, чтобы баланс засчитался. Фото в письмах бесплатные, поэтому акцент делаем на видео.</p>
+        <div class="income-alert"><h3>ТВОЙ ДОХОД: 40% от общего баланса анкеты в конце месяца</h3></div>
     </div>
 
+    <div class="card">
+        <h2>Подарки</h2>
+        <p>На сайте у мужчин есть возможность дарить подарки — как денежные, так и игрушки или другие материальные подарки.</p>
+        <p>Если девушка записывает видео о том, что получила подарок, такой подарок засчитывается в нашу пользу.</p>
+    </div>
+
+    <div class="premium-danger">
+        <span class="danger-text">Premium Communication — ВАЖНО</span>
+        <p>Эта функция позволяет мужчине запросить обмен контактами (телефон, почта) с девушкой.</p>
+        <h3 style="margin-top:20px;">НА PREMIUM COMMUNICATION НЕ СОГЛАШАЕМСЯ</h3>
+        <p style="text-align:center; margin-top:10px;">С любым вопросом по этой функции — сразу пишите своему администратору.</p>
+        <p style="text-align:center; margin-top:10px; font-weight:bold; color:#ff8a80;">Общаться с мужчинами вне сайта и передавать контакты категорически запрещено.</p>
+    </div>
+
+    <div class="important-note">
+        <b>Напоминание:</b> подкрепляйте слова фото и видео из галереи анкеты. Все девушки на сайте контактны и сами дают материал. Если нужно что-то новое — пишите администратору.
+    </div>
+</div>
+
+<!-- ===================== UK ===================== -->
+<div data-lang="uk">
+    <h1>Розділ 3: Послуги на сайті та розцінки</h1>
+
+    <div class="card">
+        <h2>За що ми отримуємо гроші?</h2>
+        <p>На сайті є два стилі роботи: хтось любить вести багато чатів одночасно, а хтось робить акцент на листах. Раджу поєднувати обидва стилі для максимального балансу.</p>
+        <div class="price-grid">
+            <div class="price-item"><span>Хвилина чату</span><span class="price-tag">0,14 $</span></div>
+            <div class="price-item"><span>Фото в чаті (надіслане чи отримане)</span><span class="price-tag">1,5 $</span></div>
+            <div class="price-item"><span>Відповідь на лист</span><span class="price-tag">1,5 $</span></div>
+            <div class="price-item"><span>Перегляд відео в листі</span><span class="price-tag">1,0 $</span></div>
+        </div>
+        <p><b>Важливо:</b> за вхідний лист гроші не нараховуються — потрібно саме <b>відповісти</b> на нього, щоб баланс зарахувався. Фото в листах безкоштовні, тому акцент робимо на відео.</p>
+        <div class="income-alert"><h3>ТВІЙ ДОХІД: 40% від загального балансу анкети в кінці місяця</h3></div>
+    </div>
+
+    <div class="card">
+        <h2>Подарунки</h2>
+        <p>На сайті чоловіки мають можливість дарувати подарунки — як грошові, так і іграшки чи інші матеріальні подарунки.</p>
+        <p>Якщо дівчина записує відео про те, що отримала подарунок, такий подарунок зараховується на нашу користь.</p>
+    </div>
+
+    <div class="premium-danger">
+        <span class="danger-text">Premium Communication — ВАЖЛИВО</span>
+        <p>Ця функція дозволяє чоловікові запросити обмін контактами (телефон, пошта) з дівчиною.</p>
+        <h3 style="margin-top:20px;">НА PREMIUM COMMUNICATION НЕ ПОГОДЖУЄМОСЯ</h3>
+        <p style="text-align:center; margin-top:10px;">З будь-яким питанням щодо цієї функції — одразу пишіть своєму адміністратору.</p>
+        <p style="text-align:center; margin-top:10px; font-weight:bold; color:#ff8a80;">Спілкуватися з чоловіками поза сайтом і передавати контакти категорично заборонено.</p>
+    </div>
+
+    <div class="important-note">
+        <b>Нагадування:</b> підкріплюйте слова фото та відео з галереї анкети. Усі дівчата на сайті контактні й самі дають матеріал. Якщо потрібно щось нове — пишіть адміністратору.
+    </div>
+</div>
+
+<!-- ===================== EN ===================== -->
+<div data-lang="en">
+    <h1>Chapter 3: Site Services & Rates</h1>
+
+    <div class="card">
+        <h2>What do we get paid for?</h2>
+        <p>There are two working styles on the site: some prefer running many chats at once, others focus on letters. I recommend combining both for the best balance.</p>
+        <div class="price-grid">
+            <div class="price-item"><span>1 minute of chat</span><span class="price-tag">$0.14</span></div>
+            <div class="price-item"><span>Photo in chat (sent or received)</span><span class="price-tag">$1.50</span></div>
+            <div class="price-item"><span>Reply to a letter</span><span class="price-tag">$1.50</span></div>
+            <div class="price-item"><span>Video watched in a letter</span><span class="price-tag">$1.00</span></div>
+        </div>
+        <p><b>Important:</b> you don't earn anything for an incoming letter — you have to <b>reply</b> to it for the balance to count. Photos in letters are free, so we focus on videos.</p>
+        <div class="income-alert"><h3>YOUR INCOME: 40% of the profile's total balance at the end of the month</h3></div>
+    </div>
+
+    <div class="card">
+        <h2>Gifts</h2>
+        <p>Men on the site can send gifts — money gifts as well as toys or other physical gifts.</p>
+        <p>If the woman records a video showing she has received the gift, the gift is credited in our favor.</p>
+    </div>
+
+    <div class="premium-danger">
+        <span class="danger-text">Premium Communication — IMPORTANT</span>
+        <p>This feature lets a man request an exchange of contact details (phone, email) with the woman.</p>
+        <h3 style="margin-top:20px;">WE DO NOT AGREE TO PREMIUM COMMUNICATION</h3>
+        <p style="text-align:center; margin-top:10px;">For any question about this feature, write to your administrator right away.</p>
+        <p style="text-align:center; margin-top:10px; font-weight:bold; color:#ff8a80;">Talking to men outside the site or sharing contacts is strictly forbidden.</p>
+    </div>
+
+    <div class="important-note">
+        <b>Reminder:</b> back up your words with photos and videos from the profile gallery. All the women on the site are in contact with us and provide their own material. If you need something new, write to your administrator.
+    </div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
