@@ -18,7 +18,7 @@
       { href: 'deposit.html', ru: '3. Получение оплаты', en: '3. Getting paid' },
       { href: 'withdraw.html', ru: '4. Вывод на карту', en: '4. Withdraw to card' }
     ],
-    back: { href: '../day2.html#money', ru: '← Назад к обучению', en: '← Back to training' }
+    back: { href: '../day1.html#money', ru: '← Назад к обучению', en: '← Back to training' }
   };
   var FLAGS = [
     { code: 'ru', flag: '🇷🇺', label: 'RU', title: 'Русский' },
