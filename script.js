@@ -15,9 +15,10 @@
   var MENU = {
     title: { ru: 'Обучение · 2026', uk: 'Навчання · 2026', en: 'Training · 2026' },
     items: [
-      { href: 'day1.html', ru: 'День 1 — Основы и рассылки', uk: 'День 1 — Основи та розсилки', en: 'Day 1 — Basics & Mailings' },
-      { href: 'day2.html', ru: 'День 2 — Сайт, письма и ИИ', uk: 'День 2 — Сайт, листи та ШІ', en: 'Day 2 — Site, Letters & AI' },
+      { href: 'day1.html', ru: 'День 1 — Основы, сайт и письма', uk: 'День 1 — Основи, сайт і листи', en: 'Day 1 — Basics, Site & Letters' },
+      { href: 'day2.html', ru: 'День 2 — Анкета и рассылки', uk: 'День 2 — Анкета та розсилки', en: 'Day 2 — Profile & Mailings' },
       { href: 'day3.html', ru: 'День 3 — Правила и итог', uk: 'День 3 — Правила та підсумок', en: 'Day 3 — Rules & Final Check' },
+      { href: 'ai.html', ru: '🤖 ИИ-ассистент', uk: '🤖 ШІ-асистент', en: '🤖 AI Assistant' },
       { href: 'wallet/index.html', ru: '💰 Криптокошелёк', uk: '💰 Криптогаманець', en: '💰 Crypto wallet' }
     ],
     forbidden: { href: 'forbidden.html', ru: '⛔ Что запрещено', uk: '⛔ Що заборонено', en: '⛔ What Is Forbidden' }
