@@ -105,8 +105,23 @@
     });
   }
 
+
+  function buildZoom() {
+    var modal = document.createElement('div'); modal.id = 'zoom';
+    var big = document.createElement('img'); big.alt = ''; modal.appendChild(big);
+    function close() { modal.classList.remove('open'); document.body.style.overflow = ''; }
+    modal.addEventListener('click', close);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    document.body.appendChild(modal);
+    document.querySelectorAll('.main-content img').forEach(function (img) {
+      img.style.cursor = 'zoom-in';
+      img.addEventListener('click', function () { big.src = img.currentSrc || img.src; modal.classList.add('open'); document.body.style.overflow = 'hidden'; });
+    });
+  }
+
   buildSidebar();
   buildLangBar();
+  buildZoom();
   setLang(savedLang());
   setTheme(document.documentElement.getAttribute('data-theme') || 'light');
 })();

@@ -300,3 +300,8 @@ body {
   .sidebar, .card, .task-box { -webkit-backdrop-filter: none; backdrop-filter: none; }
   .card:hover { transform: none; }
 }
+
+#zoom { -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+#zoom.open { animation: lh-fade .2s ease; }
+#zoom img { max-width: 96vw; max-height: 94vh; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+@keyframes lh-fade { from { opacity: 0; } to { opacity: 1; } }
